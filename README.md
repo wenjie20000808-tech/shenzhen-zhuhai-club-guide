@@ -10,7 +10,7 @@
 - **最新优惠与避坑测评**：实时更新各大水会团购套餐、技师服务口碑、环境设施对比及消费攻略。
 
 ## 立即访问与订阅
-- **网页版免登录直接预览**：[https://t.me/zhuhai080899](https://t.me/zhuhai080899)
+- **网页版免登录直接预览**：[https://t.me/s/zhuhai080899](https://t.me/s/zhuhai080899)
 - **Telegram 客户端直达**：[https://t.me/zhuhai080899](https://t.me/zhuhai080899)
 
 ---
