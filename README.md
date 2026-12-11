@@ -1,3 +1,4 @@
+<meta name="google-site-verification" content="Ic-rQkrKththF4hQm66o7aetPxi-lXDmXGy0yDgvp0s" />
 # shenzhen-zhuhai-club-guide
 分享深圳会所，珠海会所内容日常探店，主推深圳珠海会所各区服务好，环境好，质量店。
 # 深圳珠海会所推荐与休闲水疗指南 | Telegram 频道
